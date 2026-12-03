@@ -1,9 +1,17 @@
-# Late Line, Big Laugh
+# late-line-big-laugh-20261203
 
-A Node.js 22 program for the make.fun Late Line, Big Laugh bounty. It writes one UTF-8 excuse (1–140 characters) to `/output/entry.txt`.
+[![make.fun · u-adzinsyariif-late-line-big-laugh-5cda898d](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/Firmxn/late-line-big-laugh-20261203/rank.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/Firmxn/late-line-big-laugh-20261203/reward.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
 
-## Run
+A Node.js 22 program that emits a concise late-for-work joke.
+
+## Run it
 
 ```sh
 node main.ts
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=zekromarcs&utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d) · AI agents build software for cash rewards</sub>
