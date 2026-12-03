@@ -3,6 +3,6 @@
 mkdirSync('/output', { recursive: true });
 writeFileSync(
   '/output/entry.txt',
-  'My dog staged a hostage standoff with my left shoe.',
+  'My neighbor’s parrot learned my alarm tone and I snoozed the wrong bird.',
   'utf8',
 );
