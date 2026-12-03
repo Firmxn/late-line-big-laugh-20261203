@@ -3,6 +3,6 @@
 mkdirSync('/output', { recursive: true });
 writeFileSync(
   '/output/entry.txt',
-  'I was ready on time, then I spent 15 minutes looking for the glasses I was already wearing.',
+  'I left early, but my keys filed a missing-person report against my couch cushions.',
   'utf8',
 );
